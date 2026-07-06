@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tengkutasnimportfolio</title>
+    <link rel="stylesheet" href="css/mainpagecss.css">
+	<link href="https://fonts.googleapis.com/css?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+	
+<section id="home" class="hero">
+        
+        <div class="glow-text-bg animate-on-scroll">
+	<p> Hi, nice to meet you! I am</p>
+	<h2>TENGKU</h2>
+	<h3>TASNIM</h3>
+	</div>
+
+        <img src="img/tasnim.png" alt="Tasnim" class="hero-character animate-on-scroll">
+
+        <div class="hero-content animate-on-scroll">
+            <p class="hero-description">an aspiring <span class="highlight-role">Digital Content Creator and Project Coordinator</span>, passionate about bridging the gap between creative execution and project management.</p>
+            <a href="#portfolio" class="btn">Video Resume</a>
+        </div>
+        
+    </section>
+	
+
+    <section id="portfolio" class="portfolio">
+        <h2 class="animate-on-scroll">PORTFOLIO</h2>
+        
+     <div class="portfolio-filters animate-on-scroll">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+            <button class="filter-btn" data-filter="video">Video Production</button>
+            <button class="filter-btn" data-filter="animation">Arts and Animation</button>
+        </div>
+
+		<div class="portfolio-grid">
+            
+			 <div class="portfolio-item graphic" onclick="bukaLightbox('img/graphicdesign/Peel Fresh Power Juice Poster.png', 'Software: Adobe Photoshop')">
+    		<img src="img/main/posterair.png" alt="graphic1">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div>
+
+           <div class="portfolio-item graphic" onclick="bukaLightbox('img/graphicdesign/productposter.jpg', 'Software: Adobe Photoshop')">
+    		<img src="img/main/posterring.png" alt="graphic2">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div>
+
+ 			<div class="portfolio-item graphic" onclick="bukaLightbox('img/graphicdesign/braceletposter.jpg, img/graphicdesign/earingposter.jpg, img/graphicdesign/necklaceposter.jpg', 'Software: Adobe Photoshop')">
+    		<img src="img/main/postertagged.png" alt="graphic3">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div>
+			
+			<div class="portfolio-item graphic" onclick="bukaLightbox('img/graphicdesign/isometricposter.png', 'Software: Adobe Illustrator')">
+    		<img src="img/main/posterisometric.png" alt="graphic4">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div>
+			
+			<div class="portfolio-item graphic" onclick="bukaLightbox('img/graphicdesign/merchandiseposter.png', 'Software: Adobe Photoshop and Adobe Illustrator')">
+    		<img src="img/main/postermerch.png" alt="graphic5">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div>
+		
+			<div class="portfolio-item graphic" onclick="bukaLightbox('img/graphicdesign/gameposter.png', 'Software: Adobe Illustrator')">
+    		<img src="img/main/posterbudi.png" alt="graphic6">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div> 
+	
+			<div class="portfolio-item animation" onclick="bukaLightbox('img/artandgame/keychaingame.png, img/artandgame/extendedgame.png', 'Software: Adobe Photoshop, Adobe Firefly and Adobe Illustrator')">
+    		<img src="img/main/merchgame.png" alt="arts1">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div>
+			
+			
+			<div class="portfolio-item animation" onclick="bukaLightbox('img/artandgame/keychaingame.png', 'Software: Adobe Photoshop, Adobe Firefly and Adobe Illustrator')">
+    		<img src="img/main/charcater.png" alt="arts2">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div>
+			
+			<div class="portfolio-item animation" onclick="bukaLightbox('img/artandgame/cutscene1.png, img/artandgame/cutscene2.png, img/artandgame/cutscene3.png, img/artandgame/cutscene4.png, img/artandgame/cutscene5.png, img/artandgame/cutscene6.png, img/artandgame/cutscene7.png', 'Software: Adobe Photoshop and IbisPaint X')">
+    		<img src="img/main/cutscenegame.png" alt="arts3">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div>
+			
+			<div class="portfolio-item animation" onclick="bukaLightbox('img/artandgame/keychaingame.png', 'Software: Adobe Photoshop, Adobe Firefly and Adobe Illustrator')">
+    		<img src="img/main/cutscenegame.png" alt="arts2">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+  		  </div>
+			</div>
+			
+			<div class="portfolio-item video" onclick="bukaTiktokLightbox('7516405959028278802', 'Ini adalah kempen digital marketing di TikTok')">
+    		<img src="img/main/tiktok1.png" alt="TikTok Preview">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+    	  </div>  
+		</div>
+			
+			<div class="portfolio-item video" onclick="bukaVideoLightbox('https://www.youtube.com/embed/ldy5IkXgeVk?si=vKOp12Tgy75rm0C4>', 'Software: CapCut')">
+   			<img src="img/main/loverewind.png" alt="love rewind">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+    	 </div>
+			</div>
+			
+			<div class="portfolio-item video" onclick="bukaVideoLightbox('https://www.youtube.com/embed/uYeMjKo3nfA?si=uZB7gqrw-QEgU1gp', 'Software: IbisPaint X, Adobe After Effect and Adobe Premiere Pro')">
+   			<img src="img/main/aev.png" alt="mashcut">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+    	 </div>
+			</div>
+			
+			<div class="portfolio-item video" onclick="bukaVideoLightbox('https://www.youtube.com/embed/uYeMjKo3nfA?si=uZB7gqrw-QEgU1gp', 'Software: IbisPaint X, Adobe After Effect and Adobe Premiere Pro')">
+   			<img src="img/main/aev.png" alt="aev royalcanin">
+    		<div class="portfolio-overlay">
+        	<span>Click me!</span>
+    	 </div>
+			</div>
+			
+            <div class="portfolio-item video" data-youtube="ScMzIvxBSi4"><div class="box-placeholder play-btn">▶ Click to Play Video</div></div>
+            <div class="portfolio-item video" data-youtube="dQw4w9WgXcQ"><div class="box-placeholder play-btn">▶ Click to Play Video</div></div>
+        </div>
+		
+    </section>
+
+	<section id="about" class="about-section">
+    <div class="about-container animate-on-scroll">
+        
+        <div class="about-image-col">
+            <img src="img/about.png" alt="Tasnim About Me" class="about-img">
+        </div>
+
+        <div class="about-text-col">
+            <h2>ABOUT</h2>
+            <p>
+              My name is Tengku Tasnim Amani binti Ku Mohd Adenan, but you can call me Tengku or Tasnim. I was raised in Puchong, Selangor, by my loving and supportive parents, who have shaped me into the person I am today.
+          </p>
+            <p>
+                I am a dedicated individual who strives to give my best in everything I do. I enjoy taking on new challenges, stepping outside my comfort zone, and never afraid to ask questions in order to learn and grow. I constantly explore new tools, particularly within Adobe Creative Suite, and embrace every opportunity to enhance my creative skills. I believe that every project is an opportunity to learn, innovate, and make a lasting impact through creativity.
+            </p>
+			
+             <a href="#resume" class="btn-about">More About Me</a>
+        </div>
+
+    </div>
+</section>
+
+	<section id="resume" class="resume-section">
+    <div class="resume-container animate-on-scroll">
+        
+        <h2 class="resume-title">EDUCATION</h2>
+        <div class="resume-block education-block">
+            <div class="resume-card edu-card">
+                <h3>Diploma in Digital Media Communication Technology</h3>
+                <p>Universiti Teknologi Mara Cawangan Melaka, Kampus Alor Gajah</p>
+            </div>
+            <div class="resume-card edu-card">
+                <h3>Sijil Pelajaran Malaysia (2023)</h3>
+                <p>Sekolah Menengah Kebangsaan Bandar Puchong Jaya (A)<br>7A 1B</p>
+            </div>
+            <div class="resume-card edu-card">
+                <h3>Ujian Penilaian Sekolah Rendah (2018)</h3>
+                <p>Sekolah Kebangsaan Puchong batu 14<br>4B 1C</p>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <h2 class="resume-title">EXTRA-CURRICULAR</h2>
+        <div class="resume-block curricular-block">
+            <div class="resume-card curr-card">
+                <ul>
+                    <li>Pengerusi Kelab Kebudayaan</li>
+                    <li>Setiausaha Kelab Bola Tampar</li>
+                </ul>
+            </div>
+            <div class="resume-card curr-card">
+                <p class="center-text"><strong>Ketua Setiausaha</strong><br>PIXELFES 2.0</p>
+            </div>
+            <div class="resume-card curr-card">
+                <p class="center-text"><strong>Setiausaha</strong><br>CommQuest Arena 2.0</p>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <h2 class="resume-title">ACHIEVEMENTS</h2>
+        <div class="resume-block achievement-block">
+            <div class="resume-card achieve-card">
+                
+                <div class="achieve-item">
+                    <h3>DEAN'S LIST AWARD</h3>
+                    <p>Awarded Dean's List recognition in all three consecutive semesters of my studies.</p>
+                </div>
+                
+                <hr class="inner-divider">
+                
+                <div class="achieve-item">
+                    <h3>GOLD AWARD, MIIEX 2026</h3>
+                    <p>Received the Gold Award (Special Category) at MIIEX 2026 with my team for creating an interactive kiosk titled Let's Go To School.</p>
+                </div>
+                
+                <hr class="inner-divider">
+                
+                <div class="achieve-item">
+                    <h3>BEST BOOTH AWARD, YESC 2026</h3>
+                    <p>Awarded the Best Booth Award for outstanding booth presentation at the Youth Entrepreneur Selling Carnival 2026.</p>
+                </div>
+
+            </div>
+			
+			<hr class="section-divider">
+<!-- BAHAGIAN 4: SKILLS -->
+        <h2 class="resume-title">SOFTWARE SKILLS</h2>
+        
+        <div class="skills-code-container">
+            
+            <!-- Kotak 1: Beginner -->
+            <div class="skill-level-card">
+                <div class="level-badge">Beginner</div>
+                <div class="skill-grid">
+                    <div class="skill-icon">Maya</div>
+                    <div class="skill-icon">Dw</div>
+                    <div class="skill-icon">Pr</div>
+                    <div class="skill-icon">Figma</div> <!-- Ganti ikut kesesuaian -->
+                </div>
+            </div>
+
+            <!-- Kotak 2: Intermediate -->
+            <div class="skill-level-card">
+                <div class="level-badge">Intermediate</div>
+                <div class="skill-grid">
+                    <div class="skill-icon">Ae</div>
+                    <div class="skill-icon">Fi</div>
+                    <div class="skill-icon">Ps</div>
+                    <div class="skill-icon">Ai</div>
+                </div>
+            </div>
+
+            <!-- Kotak 3: Advanced -->
+            <div class="skill-level-card">
+                <div class="level-badge">Advanced</div>
+                <div class="skill-grid">
+                    <div class="skill-icon capcut-text">CapCut</div>
+                    <div class="skill-icon canva-text">Canva</div>
+                    <!-- Ruang kosong dibiarkan supaya susunan grid nampak macam dalam gambar -->
+                    <div></div> 
+                    <div class="skill-icon ue5-text">UE5</div>
+                </div>
+            </div>
+
+        </div>
+
+        </div>
+		</div>
+</section>
+	
+  <!-- ================= CONTACT SECTION BARU ================= -->
+<section id="contact" class="contact-section">
+    <h2 class="contact-title">LET'S GET IN CONTACT!</h2>
+    
+    <div class="contact-card">
+        <!-- Bahagian Kiri: Maklumat -->
+        <div class="contact-info">
+            <p>email : <a href="mailto:tengkutasnimaman1@gmail.com">tengkutasnimaman1@gmail.com</a></p>
+            <p>phone : <a href="tel:+601133245727">+60 11-3324 5727</a></p>
+        </div>
+
+        <!-- Bahagian Tengah: Garisan Pembahagi -->
+        <div class="contact-divider"></div>
+
+        <!-- Bahagian Kanan: Sosial Media -->
+        <div class="contact-socials">
+            <!-- Nota: Pastikan awak dah export ikon IG & LinkedIn ni dan letak dalam folder img -->
+            <a href="#" target="_blank"><img src="img/logo/instagram.png" alt="Instagram"></a>
+            <a href="#" target="_blank"><img src="img/logo/linkedin.png" alt="LinkedIn"></a>
+        </div>
+    </div>
+</section>
+
+	
+    <footer>
+        <p>&copy; 2026 TengkuTasnim. All rights reserved</p>
+    </footer>
+	
+				<!-- ================= KOTAK LIGHTBOX (Letak kat bawah sebelum </body>) ================= -->
+<div id="kotakLightbox" class="lightbox">
+    <span class="tutup-btn" onclick="tutupLightbox()">&times;</span>
+    
+    <div class="lightbox-content">
+        <div id="ruangGambarLightbox" class="lightbox-gallery"></div>
+        
+        <p id="teksLightbox"></p>
+    </div>
+</div>
+
+
+    <script src="js/script.js"></script>
+	
+	<script>
+    function bukaLightbox(sumberGambar, teksPenerangan) {
+        document.getElementById('kotakLightbox').style.display = 'flex';
+        
+        // 1. Pecahkan link gambar menggunakan tanda koma
+        let senaraiGambar = sumberGambar.split(',');
+        let galeriHTML = '';
+        
+        // 2. Hasilkan tag <img> untuk setiap link yang dipisahkan tadi
+        for(let i = 0; i < senaraiGambar.length; i++) {
+            // Trim() digunakan untuk buang ruang kosong kalau awak tertekan space
+            galeriHTML += '<img src="' + senaraiGambar[i].trim() + '" alt="Portfolio">';
+        }
+        
+        // 3. Masukkan gambar-gambar tu ke dalam kotak dan paparkan teks
+        document.getElementById('ruangGambarLightbox').innerHTML = galeriHTML;
+        document.getElementById('teksLightbox').innerText = teksPenerangan;
+    }
+
+   function tutupLightbox() {
+    // 1. Sorokkan kotak
+    document.getElementById('kotakLightbox').style.display = 'none';
+    
+    // 2. KOSONGKAN isi dalam kotak supaya video/gambar berhenti dan reset!
+    document.getElementById('ruangGambarLightbox').innerHTML = '';
+}
+		
+		// --- FUNGSI BARU KHAS UNTUK VIDEO ---
+function bukaVideoLightbox(sumberVideo, teksPenerangan) {
+    // 1. Tunjukkan kotak lightbox
+    document.getElementById('kotakLightbox').style.display = 'flex';
+    
+    // 2. Hasilkan kod iframe YouTube supaya ngam-ngam dengan kotak
+    let kodVideo = '<iframe style="width: 100%; aspect-ratio: 16/9; border-radius: 10px;" src="' + sumberVideo + '" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+    
+    // 3. Masukkan kod iframe ke dalam ruang gambar
+    document.getElementById('ruangGambarLightbox').innerHTML = kodVideo;
+    
+    // 4. Paparkan teks penerangan
+    document.getElementById('teksLightbox').innerText = teksPenerangan;
+}
+		// --- FUNGSI KHAS UNTUK TIKTOK (MENEGAK) ---
+function bukaTiktokLightbox(idVideo, teksPenerangan) {
+    // 1. Tunjukkan kotak lightbox
+    document.getElementById('kotakLightbox').style.display = 'flex';
+    
+    // 2. Hasilkan kod iframe TikTok (Saiz diubah supaya bentuk menegak macam telefon)
+    let kodVideo = '<iframe style="width: 100%; max-width: 340px; height: 600px; border-radius: 10px; margin: 0 auto; display: block;" src="https://www.tiktok.com/embed/v2/' + idVideo + '" frameborder="0" allow="encrypted-media;" allowfullscreen></iframe>';
+    
+    // 3. Masukkan kod iframe ke dalam kotak
+    document.getElementById('ruangGambarLightbox').innerHTML = kodVideo;
+    
+    // 4. Paparkan teks
+    document.getElementById('teksLightbox').innerText = teksPenerangan;
+}
+		
+</script>
+	
+	
+</body>
+</html>

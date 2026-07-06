@@ -1,0 +1,852 @@
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    color: #111;
+}
+
+/* Navigation Bar (Bentuk Kapsul Terapung) */
+.navbar {
+    position: fixed; /* Ini fungsi untuk pastikan ia tak bergerak bila scroll */
+    top: 20px; /* Jarak dari atas skrin */
+    left: 50%; /* Tolak ke tengah... */
+    transform: translateX(-50%); /* ...dan center kan betul-betul */
+    
+    background-color: #BB5DFF; /* Warna ungu terang macam dalam screenshot (boleh tukar kod hex ni kalau nak warna lain sikit) */
+    padding: 15px 190px; /* Jarak dalam kapsul (AtasBawah KiriKanan) */
+    border-radius: 50px; /* Jadikan bentuk kapsul membulat */
+    
+    z-index: 9999; /* PENTING: Supaya ia sentiasa duduk paling depan dan tak tertindih belakang gambar/glow text awak! */
+    
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4); /* Efek bayang-bayang sikit supaya dia nampak betul-betul terapung */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 60px; /* Jarak antara setiap menu (Home, Portfolio, About) */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff; /* Tulisan warna putih */
+    font-weight: 600; /* Tebalkan sikit tulisan */
+    font-size: 1.1rem;
+    transition: color 0.3s ease; /* Animasi bila mouse lalu (hover) */
+	font-family: "Poppins";
+}
+
+/* Efek bila mouse lalu atas menu (Hover) */
+.nav-links a:hover {
+    color: #F994FF; 
+}
+/* Update Hero Container */
+.hero {
+    position: relative; 
+    
+    /* GANTIKAN background-color lama dengan kod gradient ini */
+    background: linear-gradient(to top, #ffffff 1%, #E0B7FF 30%);
+    
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    overflow: hidden; 
+	position: sticky;
+    top: 0; /* Melekat tepat kat atas skrin bila scroll */
+    z-index: 1; /* Pastikan dia duduk di lapisan BAWAH */
+}
+
+/* Teks Besar "I'M" (Lapisan 2) */
+.glow-text-bg p {
+    position: absolute;
+    top: 150px; /* Jarak dari atas. Adjust ikut suka */
+    left: 1%; /* Adjust kedudukan kiri/kanan */
+    font-size: 22px; /* Saiz font sangat besar */
+    font-family: "Poppins"; /* Boleh tukar font yang lebih tebal/blocky */
+	
+    
+    color: #FFFFFF; /* Warna asas huruf (sedikit gelap) */
+    
+}
+
+/* --- Hiasan untuk Title Kerja --- */
+.highlight-role {
+    color: #b154f0; /* Warna ungu terang. Boleh tukar kod hex ni ikut warna tema awak */
+    font-size: 1.3em; /* Besarkan sikit saiz tulisan berbanding ayat biasa */
+    font-weight: 700; /* Jadikan tulisan tu tebal (bold) */
+    
+   
+}
+
+/* --- Kotak Utama Teks TENGKU TASNIM --- */
+.glow-text-bg {
+    position: relative; 
+    z-index: 100; /* Ini akan paksa KESELURUHAN kotak teks ni duduk di depan gambar */
+    margin-left: -70px;
+    /* Tambahan trick: Supaya kotak teks tak halang kalau nak klik apa-apa di belakangnya */
+    pointer-events: none; 
+}
+
+.glow-text-bg h2 {
+    margin-top: 200px;/* Jarak dari atas. Adjust ikut suka */
+    left: 0%; /* Adjust kedudukan kiri/kanan */
+    font-size: 150px; /* Saiz font sangat besar */
+    font-weight: 4;
+    font-family: Impact; /* Boleh tukar font yang lebih tebal/blocky */
+    position: relative; /* Wajib untuk z-index berfungsi */
+    z-index: 100; /* Beri nilai tinggi yang sama */
+    color: #BB5DFF; /* Warna asas huruf (sedikit gelap) */
+}
+
+.glow-text-bg h3 {
+    margin-top: -30px;/* Jarak dari atas. Adjust ikut suka */
+    margin-left: 185px; /* Adjust kedudukan kiri/kanan */
+    font-size: 150px; /* Saiz font sangat besar */
+    font-weight: 40;
+    font-family: Impact; /* Boleh tukar font yang lebih tebal/blocky */
+    position: relative; /* Wajib untuk z-index berfungsi */
+    z-index: 100; /* Beri nilai tinggi yang sama */
+    color: #BB5DFF; /* Warna asas huruf (sedikit gelap) */
+}
+/* Gambar Karakter Awak (Lapisan 3) */
+/* 1. Posisi Gambar (Rapat ke Kanan) */
+.hero-character {
+    position: absolute;
+    bottom: -95px; 
+    right: -4%; /* Ini akan letak gambar di sebelah kanan skrin. Boleh letak 0% kalau nak betul-betul rapat ke bucu */
+    height: 125vh; 
+    object-fit: contain; /* Guna contain supaya gambar tak terpotong */
+    z-index: 2;
+}
+
+/* 2. Setting Animasi */
+.hero-character.animate-on-scroll {
+    transition-delay: 0.3s; 
+    /* Kita padam kod transform di sini supaya ia guna animasi asal dari class .animate-on-scroll */
+}
+
+/* Pastikan Teks Description dan Butang (Lapisan Paling Depan) */
+.hero-content {
+    position: relative;
+    z-index: 3; /* Paling depan supaya butang boleh ditekan */
+    max-width: 400px;
+	left: 500px;
+	top: -100px;
+	
+	
+}
+.hero-content {
+    flex: 1;
+}
+
+.filter-btn{
+	color: #FFFFFF;
+}
+
+
+/* Add this new rule for your name */
+.highlight {
+    color: #802BB1; /* This is the hex code matching the purple in your screenshot */
+}
+
+.text-bar {
+    background-color: #802BB1;
+    height: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.text-bar.long { width: 80%; }
+.text-bar.medium { width: 60%; }
+
+.btn {
+    display: inline-block;
+    background-color: #BB5DFF;
+    color: white;
+    padding: 10px 50px;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-top: 10px;
+	font-family: "Poppins";
+	font-size: 1rem;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.hero-content {
+	margin-top: 330px;
+	margin-left: -200px;
+}
+.hero-description {
+	color: #FFFFFF;
+	line-height: 1.2;
+    margin-bottom: 25px;
+	font-family: "Poppins";
+	font-size: 15px;
+	
+    
+    /* INI KOD YANG PERLU DITUKAR */
+    max-width: 300px; /* Awak boleh adjust nombor ni (contoh 350px atau 500px) ikut kesesuaian mata awak */
+    
+    text-align: left; /* Pastikan tulisan rata kiri */
+}
+
+/* --- Animasi Muncul Dari Bawah --- */
+
+/* Keadaan Asal: Hilang dan duduk di bawah sikit */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(50px); 
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/* Keadaan Aktif: Muncul sepenuhnya di kedudukan asal */
+.animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0); 
+}
+
+/* Khas untuk gambar: Kita bagi delay sikit supaya teks keluar dulu, baru gambar muncul (stagger effect) */
+.hero-character.animate-on-scroll {
+    transition-delay: 0.3s; 
+}
+
+.hero-content.animate-on-scroll {
+    transition-delay: 0.5s; /* Butang dan teks kecil keluar paling last */
+}
+
+.image-placeholder {
+    width: 300px;
+    height: 400px;
+    background-color: #802BB1;
+    position: relative;
+}
+
+/* Crossed lines for placeholder effect */
+.image-placeholder::before, .image-placeholder::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    border: 1px solid #802BB1;
+}
+.image-placeholder::before {
+    background: linear-gradient(to bottom right, transparent 49%, #802BB1 50%, transparent 51%);
+}
+.image-placeholder::after {
+    background: linear-gradient(to top right, transparent 49%, #802BB1 50%, transparent 51%);
+}
+
+/* Portfolio Section */
+.portfolio {
+    background-color: #E3BDFF;
+   padding-top: 80px; /* Boleh adjust 60px - 100px ikut kesesuaian mata awak */
+    
+    /* 3. RAPATKAN GAP: Tarik section ni naik sikit supaya bertindih dengan ombak dan elak garisan terputus */
+    margin-top: -5px; 
+    
+    /* ... biarkan kod lain yang sedia ada di bawah ini ... */
+    text-align: center;
+    padding-bottom: 50px;
+	position: relative; 
+    z-index: 10; /* Nombor besar pastikan lapisan ungu ni duduk DEPAN hero */
+    
+    /* Sikit trik supaya bayang-bayang buat dia nampak macam helaian kertas naik ke atas */
+    box-shadow: 0 -15px 30px rgba(0, 0, 0, 0.15);
+	font-family: "Poppins";
+}
+
+/* Ensure portfolio images fit the square boxes perfectly */
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.portfolio h2 {
+    font-size: 135PX;
+    font-weight: 4;
+    margin-bottom: 20px;
+	font-family: Impact; 
+	color: #8b3dc4;
+	
+}
+
+.portfolio-filters {
+    padding: 10px 0;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Bentuk Kapsul untuk Butang Filter */
+.filter-btn {
+    background-color: #b154f0; /* Warna ungu yang sama dengan navbar */
+    color: #ffffff;
+    padding: 10px 25px; /* Jarak untuk gemukkan kapsul (AtasBawah KiriKanan) */
+    border-radius: 50px; /* Jadikan bentuk kapsul */
+    border: none; /* Pastikan tiada garis tepi */
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+	font-family: "Poppins";
+}
+/* Efek bila mouse lalu (Hover) ATAU bila butang sedang dipilih (Aktif) */
+.filter-btn:hover, 
+.filter-btn.active {
+    background-color: #F994FF; /* Warna ungu gelap sikit */
+        
+    transform: scale(1.05); /* Butang kekal besar sikit bila aktif */
+}
+
+.filter-btn.active {
+    font-weight: bold;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.portfolio-item {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #777;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+/* Make sure iframe fills the box perfectly */
+.portfolio-item iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.box-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ddd;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.box-placeholder.play-btn {
+    background-color: #666;
+}
+
+/* --- CONTACT SECTION BACKGROUND --- */
+.contact-section {
+    background-color: #b154f0; /* Warna latar ungu terang */
+    padding: 80px 20px 100px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+	position: relative; 
+    z-index: 10; /* Nombor besar pastikan lapisan ungu ni duduk DEPAN hero */
+}
+
+/* --- TAJUK BESAR --- */
+.contact-title {
+    font-size: 90px;
+	font-weight: 4;
+    font-family: Impact;
+    color: #ffffff; /* Warna tajuk ungu gelap */
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+/* --- KOTAK KAD CONTACT --- */
+.contact-card {
+    background-color: #dcb3ff; /* Warna ungu cair untuk kotak */
+    padding: 40px 60px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px; /* Jarak antara elemen dalam kad */
+    max-width: 800px;
+    width: 100%;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); /* Efek drop shadow */
+}
+
+/* --- TEKS EMAIL & PHONE --- */
+.contact-info {
+    text-align: left;
+    flex: 1; /* Ambil ruang sekata */
+}
+
+.contact-info p {
+    font-size: 14px;
+    color: #ffffff;
+    margin: 10px 1px;
+    font-family: "Poppins";
+}
+
+.contact-info a {
+    color: #ffffff;
+    text-decoration: underline; /* Gariskan link macam dalam gambar */
+    text-underline-offset: 4px; /* Jarak sikit garisan dengan huruf */
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #6a219e; /* Warna berubah bila hover */
+}
+
+/* --- GARISAN PEMBAHAGI --- */
+.contact-divider {
+    width: 2px;
+    height: 80px;
+    background-color: #792fb5; /* Garisan ungu gelap */
+    border-radius: 2px;
+}
+
+/* --- IKON SOSIAL MEDIA --- */
+.contact-socials {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Jarak antara ikon IG dan LinkedIn */
+}
+
+.contact-socials img {
+    width: 60px; /* Saiz ikon */
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.contact-socials img:hover {
+    transform: scale(1.1); /* Efek membesar sikit bila hover */
+}
+/* --- ABOUT SECTION BACKGROUND --- */
+.about-section {
+    background-color: #d19aff; /* Warna ungu pastel/cair ikut contoh gambar awak */
+    padding: 100px 20px; /* Ruang bernafas atas dan bawah */
+    color: #8b3dc4;
+	position: relative; 
+    z-index: 10; /* Nombor besar pastikan lapisan ungu ni duduk DEPAN hero */
+}
+
+/* --- SUSUNAN KIRI & KANAN --- */
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 60px; /* Jarak antara gambar dan teks */
+}
+
+/* --- BAHAGIAN GAMBAR --- */
+.about-image-col {
+    flex: 1; /* Ambil 1 bahagian ruang */
+    display: flex;
+    justify-content: center;
+	height: 550px;
+	margin-left: -45px;
+	
+}
+
+
+/* --- BAHAGIAN TEKS --- */
+.about-text-col {
+    flex: 2; /* Ambil 1.5 bahagian ruang (teks lebih lebar dari gambar) */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Susun semua elemen ke kiri */
+	margin-right: 20px;
+	height:390px;
+	
+}
+
+
+
+.about-text-col h2 {
+    font-size: 70px;
+	font-weight: 4;
+    font-family: Impact; /* Font tajuk besar yang awak guna */
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-align: center; 
+    width: 100%; /* Ini akan pastikan tajuk ABOUT duduk center di atas perenggan */
+}
+
+.about-text-col p {
+    font-size: 13px;
+    line-height: 1.50;
+    margin-bottom: 20px;
+    color: #570B8A;
+    text-align: justify; /* Teks nampak blok dan kemas kiri kanan */
+	font-family: "Poppins";
+}
+
+/* --- BAHAGIAN TEKS (Dengan Efek Kotak Glassmorphism) --- */
+.about-text-col {
+    flex: 4; 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    
+    /* --- KOD BARU TAMBAH KAT SINI --- */
+    
+    /* 1. Warna Kotak & Low Opacity (Putih dengan 15% ketelusan) */
+    background-color: rgba(255, 255, 255, 0.15); 
+    
+    /* 2. Bucu Tak Tajam */
+    border-radius: 25px; 
+    
+    /* 3. Jarak supaya teks tak langgar dinding kotak (atas/bawah & kiri/kanan) */
+    padding: 15px 30px; 
+    
+    /* 4. Drop Shadow Lembut (X-offset, Y-offset, Blur, Warna gelap sikit) */
+    box-shadow: 30px 30px 30px -20px #7D0CCE;
+    
+    /* Tambahan magis: Efek blur pada background di belakang kotak (Frosted Glass) */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Untuk support browser Safari */
+}
+
+/* --- BUTANG GET TO KNOW ME --- */
+.btn-about {
+    background-color: #CC83FF; /* Ungu gelap */
+    padding: 12px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 1px;
+    transition: all 0.3s ease;
+	font-family: "Poppins";
+	font-size: 13px;
+	font-weight: bold;
+}
+
+
+.btn-about:hover {
+    background-color: #F994FF;
+    transform: scale(1.05);
+}
+/* Footer */
+/* Bahagian Footer / Bawah Sekali */
+footer {
+    text-align: center;
+    background-color: #b154f0;
+	position: relative; 
+    z-index: 10; /* Nombor besar pastikan lapisan ungu ni duduk DEPAN hero */
+    
+ 
+}
+
+footer p {
+	color: #FFFFFF;
+	font-family: Andale Mono;
+	font-size: 1rem;
+}
+
+/* --- EFEK HOVER PORTFOLIO ITEM --- */
+.portfolio-item {
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 15px; /* Sesuaikan kalau nak bucu bulat lagi */
+}
+
+/* Kotak ungu yang tersorok di atas gambar */
+.portfolio-overlay {
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(177, 84, 240, 0.85); /* Warna ungu dengan opacity */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0; /* Sorokkan masa biasa */
+    transition: opacity 0.3s ease; /* Bagi efek perlahan bila muncul */
+}
+
+/* Bila mouse lalu (hover), tunjukkan kotak ungu tu */
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+/* Tulisan 'Click me!' */
+.portfolio-overlay span {
+    color: white;
+    font-size: 50px;
+    font-weight: 4;
+    font-family: Impact; /* Ikut font tajuk awak */
+    letter-spacing: 2px;
+}
+
+
+/* --- BENTUK KOTAK POPUP (LIGHTBOX) --- */
+.lightbox {
+    display: none; /* Sorokkan kotak ni pada asalnya */
+    position: fixed;
+    z-index: 9999; /* Pastikan dia duduk paling depan sekali! */
+    left: 0; 
+    top: 0; 
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85); /* Latar belakang hitam lutsinar */
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox-content {
+    background-color: #dcb3ff; /* Warna ungu cair dari design Contact awak */
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    position: relative;
+}
+
+.lightbox-content img {
+    width: 100%;
+    max-height: 70vh; /* Hadkan tinggi gambar supaya tak lebih skrin */
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.lightbox-content p {
+    margin-top: 15px;
+    color: #4a148c; /* Teks penerangan warna ungu gelap */
+    font-size: 13px;
+    font-weight: 4;
+	font-family: "Poppins";
+}
+
+/* Butang tutup (X) */
+.tutup-btn {
+    position: absolute;
+    top: 20px; 
+    right: 40px;
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tutup-btn:hover {
+    color: #b154f0;
+}
+
+/* --- SUSUNAN BANYAK GAMBAR DALAM LIGHTBOX --- */
+.lightbox-gallery {
+    max-height: 60vh; /* Hadkan tinggi supaya ada ruang untuk scroll */
+    overflow-y: auto; /* Wujudkan scrollbar automatik kalau gambar banyak */
+    display: flex;
+    flex-direction: column; /* Susun gambar atas ke bawah */
+    gap: 15px; /* Jarak selesa antara gambar-gambar tu */
+    padding-right: 10px; /* Ruang sikit untuk letak scrollbar */
+}
+
+/* Pastikan gambar dalam galeri tak herot */
+.lightbox-gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* --- Latar Belakang Resume --- */
+.resume-section {
+    /* Warna latar ni sama dengan warna latar About section awak */
+    background-color: #dcb3ff; 
+    padding: 80px 20px;
+	position: relative; 
+    z-index: 10; /* Nombor besar pastikan lapisan ungu ni duduk DEPAN hero */
+	
+}
+
+.resume-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* --- Tajuk Utama --- */
+.resume-title {
+    font-size: 80PX;
+	font-weight: 4;
+    font-family: Impact;
+    color: #8b3dc4; /* Warna ungu gelap sikit untuk tajuk */
+    text-align: center;
+    margin: 40px 0 30px 0;
+}
+
+/* --- Reka Bentuk Kotak (Card) Umum --- */
+.resume-card {
+    background-color: #b96ef0; /* Warna ungu terang untuk kotak */
+    border-radius: 15px;
+    padding: 20px 30px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.resume-card:hover {
+    transform: translateY(-5px); /* Efek naik sikit bila hover */
+}
+
+.resume-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.resume-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #f1f1f1;
+}
+
+/* --- Block Education (Atas Bawah) --- */
+.education-block {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* --- Block Curricular (Kiri Kanan) --- */
+.curricular-block {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.curr-card {
+    flex: 1; /* Ambil ruang sekata */
+    display: flex;
+    align-items: center; /* Centerkan teks menegak */
+    justify-content: center;
+    background-color: #d19aff; /* Warna kotak extra-curricular nampak lebih cerah sikit dlm design */
+}
+
+.curr-card ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.center-text {
+    text-align: center;
+}
+
+/* --- Block Achievements (Satu kotak besar) --- */
+.achieve-card {
+    padding: 30px 40px;
+}
+
+.achieve-item {
+    padding: 10px 0;
+}
+
+/* --- Garisan Pemisah (Divider) --- */
+.section-divider {
+    border: none;
+    height: 1px;
+    background-color: #8b3dc4; /* Warna line */
+    margin: 50px 0;
+}
+
+.inner-divider {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.3);
+    margin: 20px 0;
+}
+
+/* --- Susunan Kontena Utama --- */
+.skills-code-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Supaya kotak turun bawah kalau skrin fon kecik */
+    margin-top: 40px;
+    padding-bottom: 20px;
+}
+
+/* --- Bentuk Kotak Ungu Cerah --- */
+.skill-level-card {
+    background-color: #b96ef0; /* Warna ungu cair dari design awak */
+    border-radius: 20px;
+    padding: 40px 25px 25px; /* Padding atas lebih sikit untuk ruang tajuk */
+    position: relative; /* Penting untuk tajuk kapsul melekat di atas */
+    width: 260px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- Tajuk Kapsul (Beginner, dll) --- */
+.level-badge {
+    background-color: #4a148c; /* Warna ungu gelap */
+    color: white;
+	font-family: Poppins;
+    font-size: 15px;
+    padding: 8px 30px;
+    border-radius: 30px; /* Bentuk kapsul */
+    position: absolute;
+    top: -20px; /* Tolak naik separuh ke luar kotak */
+    left: 50%;
+    transform: translateX(-50%); /* Pastikan ia berada tepat di tengah */
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* --- Susunan Grid Ikon di dalam kotak --- */
+.skill-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 lajur kiri kanan */
+    gap: 15px;
+}
+
+/* --- Bentuk Ikon Perisian --- */
+.skill-icon {
+    background-color: #4a148c; /* Sama dengan ungu gelap */
+	height:70px;
+	margin-left: 16px;
+    color: white;
+    font-family: Impact;
+    font-size: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 1 / 1; /* Paksa kotak jadi petak sama sisi */
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5), 0 5px 10px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+    cursor: default;
+}
+
+.skill-icon:hover {
+    transform: scale(1.1); /* Ikon membesar sikit bila mouse lalu */
+}
+
+/* --- Pelarasan Saiz Teks Khusus --- */
+.capcut-text, .canva-text, .ue5-text {
+    font-size: 1rem; /* Saiz font lebih kecil untuk nama perisian yang panjang sikit */
+}
